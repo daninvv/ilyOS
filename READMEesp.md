@@ -40,7 +40,7 @@ Este proyecto no busca ser competencia de nadie ni ser el mejor playbook del mer
 ilyOS es un proyecto *open source*, con licencia [MIT](LICENSE).
 
 - **Puedes** ver, copiar, modificar y usar el código (y los *wallpapers* e imágenes) libremente, incluso en proyectos privados o personales.
-- Si lanzas al público algo basado en ilyOS (otro playbook, una variación, un fork...), **debes darme créditos**: menciona a **Daniel (@ilymaiki)**, enlaza al repositorio original y no uses mi nombre ni el nombre "ilyOS" para dar a entender que yo respaldo tu variación.
+- Si lanzas al público algo basado en ilyOS (otro playbook, una variación, un fork...), **debes darme créditos**: menciona a **Daniel (@daninvv)**, enlaza al repositorio original y no uses mi nombre ni el nombre "ilyOS" para dar a entender que yo respaldo tu variación.
 - Todo el contenido del playbook, incluidos los *wallpapers* e imágenes, es obra propia creada desde cero, y está sujeto a los mismos términos.
 
 Si vas a basar tu proyecto en ilyOS, ¡me encantaría verlo!. Publica el código de tu variación y, cuando lo lances, avísame — me hace ilusión ver en qué lo convertís (fijo que mejor que el mío), yo solo soy chaval que estudia Desarrollo Web y le gusta personalizar Windows.
